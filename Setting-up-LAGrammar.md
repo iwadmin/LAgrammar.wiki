@@ -1,0 +1,3 @@
+LAGrammar is a basic modification of LanguageTool. It is integrated with rethinkDB, where are the comments and their analyses stored. LanguageTool being written in JAVA, a python wrapper is used to provide an interface to the LanguageTool api. This python wrapper, language-check can be downloaded from, [language-check](https://pypi.python.org/pypi/language-check), albeit for a stand-alone use. It is used by a script, to use the api exposed by language-check. 
+
+   
