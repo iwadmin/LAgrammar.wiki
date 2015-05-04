@@ -6,7 +6,7 @@ LAGrammar is a basic modification of LanguageTool. It is integrated with rethink
 3. rethinkDB server [rethinkDB server](http://rethinkdb.com/docs/install/) and its python driver [python driver for rethinkdb](http://rethinkdb.com/docs/install-drivers/python/)  
 
 **Putting it all together:**  
-1. Once the above pre-requisites are in place, the repo LAGrammar has to be checked out and saved in the dist-packages folder for the python installation. Ideally, (as per my ubuntu setup), it resides in /usr/locale/lib/python3.4/dist-packages . **whereis python** should work if the folder needs to be found out.  
+1. Once the above pre-requisites are in place, the repo LAGrammar has to be checked out and saved in the dist-packages folder for the python installation. Ideally, (as per my ubuntu setup), it resides in /usr/locale/lib/python3.4/dist-packages, **whereis python** should work if the folder needs to be found out.  
 2. Create a folder **grammarcheck** in your home directory and copy the python script files **test.py** and **processor.py** to **grammarcheck** folder.
 3. Execute the **test.py** script by the following command:  
 python3 test.py
