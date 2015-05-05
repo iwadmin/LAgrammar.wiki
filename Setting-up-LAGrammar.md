@@ -8,7 +8,7 @@ LAGrammar is a basic modification of LanguageTool. It is integrated with rethink
 **Putting it all together:**  
 1. Once the above pre-requisites are in place, the repo LAGrammar has to be checked out and saved in the dist-packages folder for the python installation. Ideally, (as per my ubuntu setup), it resides in /usr/locale/lib/python3.4/dist-packages.  
 2. The folder "LAGrammar" has to be renamed to "language_check-0.7.1-py3.4.egg" and the subfolder, "source" to "language_check".  
-4. Create a folder **grammarcheck** in your home directory and copy the python script files **test.py** and **processor.py** to **grammarcheck** folder.  
+4. Create a folder **grammarcheck** in your home directory and copy the python script files **test.py**, **processor.py** and **plagiarismChecker.py** to **grammarcheck** folder.  
 5. Execute the **test.py** script.  
 6. It will ask for a user_name and a comment in the same order. Upon entering the values, LanguageTool will check for errors and as an output, it will print the analysis as well as the analysis of all of the comments made by the user in the past.  
 
