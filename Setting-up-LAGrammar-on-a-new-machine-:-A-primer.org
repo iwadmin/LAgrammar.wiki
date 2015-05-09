@@ -1,5 +1,6 @@
-## Steps to follow, assuming availability of a fresh installation of Ubuntu 14.04.1.
-### Get the prerequisites in place:
+## Steps to follow, assuming availability of a fresh installation of Ubuntu 14.04.1.  
+### Get the prerequisites in place:  
+  
 1. **Install the latest version of JAVA**  
 ```  
 grammerguy@sidekick:~$ sudo apt-get install default-jdk  
