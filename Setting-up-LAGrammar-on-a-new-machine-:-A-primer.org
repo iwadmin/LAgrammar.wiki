@@ -16,6 +16,7 @@ If python(3.2+) is already setup, we need to install pip for python(3.2+). A way
 grammerguy@sidekick:~$ pip3 --version  
 pip 1.5.4 from /usr/lib/python3/dist-packages (python 3.4)  
 ```  
+
 If it doesn't exist, we can install the same as:
 ```  
 grammerguy@sidekick:~$ sudo apt-get install python3-pip  
@@ -31,7 +32,17 @@ grammerguy@sidekick:~$ sudo apt-get install rethinkdb
 ```  
 Next, we install the python driver for rethinkdb.  
 ```  
-grammerguy@sidekick:~$ sudo pip install rethinkdb  
+grammerguy@sidekick:~$ sudo pip3 install rethinkdb  
 ```  
+
+5. **Install language-check package, which is the python wrapper for languagetool**  
+Here the directory where is the package installed is specified as target here. And the installation is only for the the current user.    
+
+```  
+grammerguy@sidekick:~$ sudo pip3 install --user --target=language-check language-check  
+```  
+6. **Get the LanguageTool-2.2 module from git hub and replace it with the LanguageTool-2.2 in the installation.**
+
+
 
 
