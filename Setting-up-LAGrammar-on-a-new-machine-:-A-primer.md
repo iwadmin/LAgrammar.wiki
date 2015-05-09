@@ -5,7 +5,6 @@
 ```  
 grammerguy@sidekick:~$ sudo apt-get install default-jdk  
 ```  
-
 2. **Check if python(3.2+) is installed**  
 ```  
 grammerguy@sidekick:~$ python3  
