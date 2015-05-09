@@ -4,7 +4,8 @@
 1. **Install the latest version of JAVA**  
 ```  
 grammerguy@sidekick:~$ sudo apt-get install default-jdk  
-```
+```  
+
 2. **Check if python(3.2+) is installed**  
 ```  
 grammerguy@sidekick:~$ python3  
@@ -23,7 +24,7 @@ If it doesn't exist, we can install the same as:
 grammerguy@sidekick:~$ sudo apt-get install python3-pip  
 ```  
 
-4. **Install rethinkdb server and python driver for rethinkdb**  
+3. **Install rethinkdb server and python driver for rethinkdb**  
 This is to install the rethinkdb server on ubuntu.  
 ```
 grammerguy@sidekick:~$ source /etc/lsb-release && echo "deb http://download.rethinkdb.com/apt $DISTRIB_CODENAME main" | sudo tee /etc/apt/sources.list.d/rethinkdb.list  
@@ -36,13 +37,14 @@ Next, we install the python driver for rethinkdb.
 grammerguy@sidekick:~$ sudo pip3 install rethinkdb  
 ```  
 
-5. **Install language-check package, which is the python wrapper for languagetool**  
+4. **Install language-check package, which is the python wrapper for languagetool**  
 Here the directory where is the package installed is specified as target here. And the installation is only for the the current user.    
 
 ```  
 grammerguy@sidekick:~$ sudo pip3 install --user --target=language-check language-check  
 ```  
-6. **Get the LanguageTool-2.2 module from git hub and replace it with the LanguageTool-2.2 in the installation.**
+
+5. **Get the LanguageTool-2.2 module from git hub and replace it with the LanguageTool-2.2 in the installation.**
 
 
 
