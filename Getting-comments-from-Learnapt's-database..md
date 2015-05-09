@@ -9,6 +9,7 @@ The python script that does grammar-check for comments will connect to rails to 
     2. **date-time** when was the comment created  
     3. user details, including **user_id**  
     4. commentable details, including **commentable_id, commentable_type**  
-    5. Additionally, the above details would be bundled in a json form.  
+    5. Total count of comments retrieved. This isn't necessarily needed as the script can count and obtain the same. But retrieving it from database seems to be a good idea. It isn't obvious whether one needs the count of users and/or commentables. But it is assumed now that they aren't needed.   
+    6. Additionally, the above details would be bundled in a json form.  
 
 3. 
