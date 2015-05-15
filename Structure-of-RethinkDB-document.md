@@ -1,42 +1,36 @@
 ### A sample document as is stored in rethinkdb:  
     {
+
     "comment": {
         "analysis": {
             "category": [
-                "Capitalization" ,
-                "Miscellaneous"
+                "Capitalization"
             ] ,
             "epos": [
-                4 ,
-                18
+                1
             ] ,
             "msg": [
-                "This sentence does not start with an uppercase letter" ,
-                "This sentence is not valid as there is no punctuation mark at the end."
+                "This sentence does not start with an uppercase letter"
             ] ,
             "rule_id": [
-                "UPPERCASE_SENTENCE_START" ,
-                "SENTENCE_END_PUNCTUATION_MARK"
+                "UPPERCASE_SENTENCE_START"
             ] ,
             "spos": [
-                0 ,
-                17
+                0
             ] ,
             "suggestions": [
                 [
-                    "Very"
-                ] ,
-                [
-                    "Use one of the following punctuation marks: ['.','!',';','?'] to terminate the sentence."
+                    "I"
                 ]
             ]
         } ,
+        "comment_id": 58050 ,
         "commentable_type": "Item" ,
-        "data": "very amazing video" ,
-        "datetimestamp": "2014-08-10T22:05:00.242+05:30" ,
-        "item_id": 6510 ,
-        "user_id": 1988
+        "data": "i know this fact." ,
+        "datetimestamp": "2014-08-10T19:22:55.731+05:30" ,
+        "item_id": 10811 ,
+        "user_id": 1984
     } ,
-    "id": "0053cd5e-1921-4239-bc2a-a8fe39f8535d"
+    "id": "196100cc-014e-4167-b496-b6561d900da3"
 
     }
