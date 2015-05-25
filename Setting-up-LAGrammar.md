@@ -5,7 +5,7 @@ LAGrammar is a basic modification of LanguageTool. It is integrated with rethink
 2. Java 6.0+  
 3. rethinkDB server [rethinkDB server](http://rethinkdb.com/docs/install/) and its python driver [python driver for rethinkdb](http://rethinkdb.com/docs/install-drivers/python/)  
 
-**For MAC OS X**
+**For MAC OS X**  
 pip3 install pycurl  
 pip3 install HTMLParser  
 
