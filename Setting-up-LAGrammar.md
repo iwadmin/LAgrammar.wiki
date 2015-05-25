@@ -5,6 +5,10 @@ LAGrammar is a basic modification of LanguageTool. It is integrated with rethink
 2. Java 6.0+  
 3. rethinkDB server [rethinkDB server](http://rethinkdb.com/docs/install/) and its python driver [python driver for rethinkdb](http://rethinkdb.com/docs/install-drivers/python/)  
 
+**For MAC OS X**
+pip3 install pycurl
+pip3 install HTMLParser
+
 **Putting it all together:**  
 1. Once the above pre-requisites are in place, the repo LAGrammar has to be checked out and saved in the dist-packages folder for the python installation. Ideally, (as per my ubuntu setup), it resides in /usr/locale/lib/python3.4/dist-packages.  
 2. The folder "LAGrammar" has to be renamed to "language_check-0.7.1-py3.4.egg" and the subfolder, "source" to "language_check".  
