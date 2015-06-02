@@ -10,3 +10,16 @@ Secondary indexes are needed to group by on nested attributes (single-value attr
     r.db("lagrammar").table("analyzed_comments").indexCreate('category',function(item){
        return r.add(item('analysis')('category'))
     }, {multi: true})
+
+### Miscellaneous Queries
+
+  Gets all the comments that has some kind of repetition
+
+    r.db("lagrammar").table("analyzed_comments").group({index: 'rule_id'}).ungroup().filter(function(data)      {
+     return r.expr(['ENGLISH_WORD_REPEAT_RULE','REPEATED_WORD_SENTENCE_RULE','PHRASE_REPETITION']).contains(data('group'))
+    }).concatMap(function(data){
+      return data('reduction')
+    }).distinct()
+
+  the above query needs an index
+    r.db("lagrammar").table("analyzed_comments").indexCreate("rule_id", {multi: true})
