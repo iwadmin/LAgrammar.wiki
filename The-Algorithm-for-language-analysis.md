@@ -1,3 +1,5 @@
+### pseudo code  
+
     after getting the comment from DB
     if not Gibberish
       1.  if not plagiarised
