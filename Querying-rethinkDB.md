@@ -23,4 +23,4 @@ Gets all the comments that has some kind of repetition
 
 the above query needs an index  
 
-       r.db("lagrammar").table("analyzed_comments").indexCreate("rule_id", {multi: true})
+     r.db("lagrammar").table("analyzed_comments").indexCreate("rule_id", {multi: true})
