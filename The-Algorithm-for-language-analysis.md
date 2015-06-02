@@ -10,3 +10,7 @@
       2. do language analysis
     else
       comment is Gibberish
+
+### How do we find Gibberish comments
+
+We use this open source python library called [gibberish-detector] (https://github.com/rrenaud/Gibberish-Detector) by [Rob Renaud] (https://github.com/rrenaud)
