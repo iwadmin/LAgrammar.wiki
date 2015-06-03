@@ -28,7 +28,7 @@ the above query needs an index
 get analysis for a user  
 
     r.db("lagrammar").table("analyzed_comments").group({index: "category"}).filter({"user_id": 2014}).map(function(analysis){
-  return {
-    comment: analysis("data")
-  }
-})
+      return {
+         comment: analysis("data")
+      }
+    })
