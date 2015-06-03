@@ -24,3 +24,11 @@ Gets all the comments that has some kind of repetition
 the above query needs an index  
 
      r.db("lagrammar").table("analyzed_comments").indexCreate("rule_id", {multi: true})
+
+get analysis for a user  
+
+    r.db("lagrammar").table("analyzed_comments").group({index: "category"}).filter({"user_id": 2014}).map(function(analysis){
+  return {
+    comment: analysis("data")
+  }
+})
