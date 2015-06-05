@@ -1,36 +1,42 @@
 ### A sample document as is stored in rethinkdb:  
+
     {
 
-    "comment": {
-        "analysis": {
-            "category": [
-                "Capitalization"
-            ] ,
-            "epos": [
-                1
-            ] ,
-            "msg": [
-                "This sentence does not start with an uppercase letter"
-            ] ,
-            "rule_id": [
-                "UPPERCASE_SENTENCE_START"
-            ] ,
-            "spos": [
-                0
-            ] ,
-            "suggestions": [
-                [
-                    "I"
-                ]
-            ]
-        } ,
-        "comment_id": 58050 ,
-        "commentable_type": "Item" ,
-        "data": "i know this fact." ,
-        "datetimestamp": "2014-08-10T19:22:55.731+05:30" ,
-        "item_id": 10811 ,
-        "user_id": 1984
-    } ,
-    "id": "196100cc-014e-4167-b496-b6561d900da3"
+    "category": [
+        "Capitalization" ,
+        "Miscellaneous"
+    ] ,
+    "comment_id": 59145 ,
+    "commentable_type": "Item" ,
+    "data": "reply check on comment check" ,
+    "datetimestamp": "2014-11-15T12:26:12.069+05:30" ,
+    "epos": [
+        5 ,
+        28
+    ] ,
+    "id": "072fe873-aa78-4797-aec2-983cdac81199" ,
+    "item_id": 96 ,
+    "msg": [
+        "This sentence does not start with an uppercase letter" ,
+        "This sentence is not valid as there is no punctuation mark at the end."
+    ] ,
+    "rule_id": [
+        "UPPERCASE_SENTENCE_START" ,
+        "SENTENCE_END_PUNCTUATION_MARK"
+    ] ,
+    "spos": [
+        0 ,
+        27
+    ] ,
+    "suggestions": [
+        [
+            "Reply"
+        ] ,
+        [
+            "Use one of the following punctuation marks: ['.','!',';','?'] to terminate the sentence."
+        ]
+    ] ,
+    "type": "incorrect" ,
+    "user_id": 7
 
     }
