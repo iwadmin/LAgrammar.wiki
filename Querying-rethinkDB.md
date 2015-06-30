@@ -32,3 +32,26 @@ get analysis for a user
          comment: analysis("data")
       }
     })
+
+### Using MAP to merge two arrays/sequence  
+**used to:** Find just the grammatical errors made by a user   
+
+    var msgs  =  r.db("lagrammar")
+       .table("analyzed_comments")
+       .filter(function(item){
+         return item("user_id").eq(727).and(item('category').contains("Grammar"));
+       })
+      .concatMap(r.row('msg'));
+    var categories = r.db("lagrammar")
+       .table("analyzed_comments")
+       .filter(function(item){
+         return item("user_id").eq(727).and(item('category').contains("Grammar"));
+       })
+       .concatMap(r.row('category'));
+
+    r.map(msgs,categories,function(msg_text,category_text){
+        return {
+          category:category_text,
+          msg:msg_text
+        }
+    }).filter(r.row("category").eq("Grammar")).group("msg").count();
