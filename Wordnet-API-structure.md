@@ -11,7 +11,7 @@ This wiki depicts the structure of API that exposes various wordnet methods and 
   
 3. **group_by** is used to specify the grouping clause. The two options available as of now are, a) group_by_definition which groups the related words by the definitions, and b) group_by_relation which groups the related words by the relations used for looking up the words.  
   
-Examples:  
+### Examples:  
   
 
   1. The endpoint,  
@@ -93,3 +93,171 @@ Examples:
         }    
       }  
   
+### Constructing the url  
+  The above mentioned endpoint is to be used with the host that is serving the API. Currently one such instance is served by nginx server running on an Ubuntu machine at 192.168.2.35. Hence the url of the two examples would be  
+> http://192.168.2.35/v1/wordnet/dive/synonym_antonym/group_by_relation/  
+and  
+> http://192.168.2.35/v1/wordnet/dive/synonym_dform/group_by_definition/  
+  
+In general, the url should look something like   
+>http://192.168.2.35/v1/wordnet/_**word**_/_**relations_to_look_for**_/_**group_by**_  
+  
+  
+## Looking up the similarities between two specified words having  
+  
+### API endpoint  
+>/v1/wordnet/_**start_word**_/_**end_word**_/_**relations_to_use**_/_find_similarity_    
+  
+1. **start_word** is the first word.  
+  
+2. **end_word** is the second word. The relations which are to be looked for are non-directional relations.  
+  
+3. **relations_to_use** specifies the relations which are to be used for finding the relation of the second word with respect to the first word. Multiple relation types are specified by using the underscore character as the concatenating character. For example, to look for relations between the two words using only synonyms and antonyms, we need to specify the value of **relations_to_use** as 'synonym_antonym'. If we want to use all of the available relation types for finding the relation between the two words, we specify the value of **relations_to_use** as 'all'.  Any of the relation types specified in the first API can be used for finding the relation between the two words.    
+  
+  ### Example  
+  > /v1/wordnet/chew/tongue/hyponym_hypernym_synonym_dform/find_similarity/  
+    
+      [
+        {
+        "start_word": "walk", 
+        "subpaths": [
+            {
+                "from": "walk", 
+                "to": "locomote", 
+                "definition": "take a walk; go for a walk; walk for pleasure", 
+                "part_of_speech": "v", 
+                "relation": "hypernym"
+            }, 
+            {
+                "from": "locomote", 
+                "to": "jump", 
+                "definition": "change location; move, travel, or proceed, also metaphorically", 
+                "part_of_speech": "v", 
+                "relation": "hyponym"
+            }
+        ], 
+        "end_word": "jump"
+      }, 
+      {
+        "start_word": "walk", 
+        "subpaths": [
+            {
+                "from": "walk", 
+                "to": "locomote", 
+                "definition": "use one's feet to advance; advance by steps", 
+                "part_of_speech": "v", 
+                "relation": "hypernym"
+            }, 
+            {
+                "from": "locomote", 
+                "to": "jump", 
+                "definition": "change location; move, travel, or proceed, also metaphorically", 
+                "part_of_speech": "v", 
+                "relation": "hyponym"
+            }
+        ], 
+        "end_word": "jump"
+      }, 
+      {
+        "start_word": "walk", 
+        "subpaths": [
+            {
+                "from": "walk", 
+                "to": "travel", 
+                "definition": "take a walk; go for a walk; walk for pleasure", 
+                "part_of_speech": "v", 
+                "relation": "hypernym"
+            }, 
+            {
+                "from": "travel", 
+                "to": "jump", 
+                "definition": "change location; move, travel, or proceed, also metaphorically", 
+                "part_of_speech": "v", 
+                "relation": "hyponym"
+            }
+        ], 
+        "end_word": "jump"
+      }, 
+      {
+        "start_word": "walk", 
+        "subpaths": [
+            {
+                "from": "walk", 
+                "to": "travel", 
+                "definition": "use one's feet to advance; advance by steps", 
+                "part_of_speech": "v", 
+                "relation": "hypernym"
+            }, 
+            {
+                "from": "travel", 
+                "to": "jump", 
+                "definition": "change location; move, travel, or proceed, also metaphorically", 
+                "part_of_speech": "v", 
+                "relation": "hyponym"
+            }
+        ], 
+        "end_word": "jump"
+      }, 
+      {
+        "start_word": "walk", 
+        "subpaths": [
+            {
+                "from": "walk", 
+                "to": "travel", 
+                "definition": "the act of walking somewhere", 
+                "part_of_speech": "n", 
+                "relation": "hypernym"
+            }, 
+            {
+                "from": "travel", 
+                "to": "jump", 
+                "definition": "change location; move, travel, or proceed, also metaphorically", 
+                "part_of_speech": "v", 
+                "relation": "hyponym"
+            }
+        ], 
+        "end_word": "jump"
+      }, 
+      {
+        "start_word": "walk", 
+        "subpaths": [
+            {
+                "from": "walk", 
+                "to": "travel", 
+                "definition": "the act of traveling by foot", 
+                "part_of_speech": "n", 
+                "relation": "hypernym"
+            }, 
+            {
+                "from": "travel", 
+                "to": "jump", 
+                "definition": "change location; move, travel, or proceed, also metaphorically", 
+                "part_of_speech": "v", 
+                "relation": "hyponym"
+            }
+        ], 
+        "end_word": "jump"
+      }, 
+      {
+        "start_word": "walk", 
+        "subpaths": [
+            {
+                "from": "walk", 
+                "to": "pass_over", 
+                "definition": "traverse or cover by walking", 
+                "part_of_speech": "v", 
+                "relation": "hypernym"
+            }, 
+            {
+                "from": "pass_over", 
+                "to": "jump", 
+                "definition": "bypass", 
+                "part_of_speech": "v", 
+                "relation": "synonym"
+            }
+        ], 
+        "end_word": "jump"
+      }
+      ]  
+  This structure warrants some explanation. The algorithm used for looking up the relation between two words is Dijkstra’s shortest path algorithm. The shortest path is defined as the number of nodes lying along the path. Hence here we extract 'all' of the shortest paths between the two words. And Each path as printed here is an element of the list. And each path is again a list of hops(or subpaths). Each subpath is actually a relationship between two nodes. So here a sample subpath involving three nodes, A, B and C, would be a list of two subpaths, one between A and B, and the other between B and C. The relationship could be in any direction, as here directions aren't important. Still each sub-path is specified with the starting word, ending word, the relationship type, definition associated with the relationship and the part of speech in which the starting word is to be used. Additionally, we also specify the starting and the ending words as specified in the API endpoint, for reference purposes.  
+
