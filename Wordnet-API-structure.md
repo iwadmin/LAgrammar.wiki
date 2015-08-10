@@ -16,84 +16,76 @@ Examples:
     > v1/wordnet/dive/synonym_dform/group_by_definition/  
     
     gives us the following output      
-          {
-            "a cheap disreputable nightclub or dance hall": {    
-              "synonym": [    
-                  "honkytonk",     
-                  "dive"]},   
-          "drop steeply": {    
-              "synonym": [    
-                  "plunge",   
-                  "plunk",   
-                  "dive"]},   
-          "someone who works underwater": {  
-            "dform": [  
-                "diver"]}, 
-        "plunge into water": {  
-            "dform": [  
-                "dive"],   
-            "synonym": [  
-                "dive"]}, 
+    {  
+        "a cheap disreputable nightclub or dance hall": {  
+                "synonym": [  
+            "honkytonk"  
+        ]  
+        },  
+        "drop steeply": {  
+                "synonym": [  
+            "plunge",  
+            "plunk"  
+        ]  
+        },  
+        "someone who works underwater": {  
+                "dform": [  
+            "diver"  
+        ]  
+        },  
         "a steep nose-down descent by an aircraft": {  
-            "synonym": [  
-                "nose_dive",   
-                "nosedive",   
-                "dive"]},   
+                "synonym": [  
+            "nose_dive",  
+            "nosedive"  
+        ]  
+        },  
         "a distinguished female operatic singer; a female operatic star": {  
-            "synonym": [  
-                "prima_donna",   
-                "diva"]},   
+                "synonym": [  
+            "prima_donna",  
+            "diva"  
+        ]  
+        },  
         "someone who dives (into water)": {  
-            "dform": [  
-                "diver"]},   
-        "swim under water": {   
-            "synonym": [  
-                "dive"]},   
+                "dform": [  
+            "diver"  
+        ]  
+        },  
         "a headlong plunge into water": {  
-            "dform": [  
-                "diving",   
-                "dive" ],   
-            "synonym": [  
-                  "diving",   
-                  "dive"]}}      
-
-
+                "dform": [  
+            "diving"  
+        ],  
+                "synonym": [  
+            "diving"  
+        ]  
+        }  
+    }  
+  
     2. The endpoint,  
 
     > v1/wordnet/dive/synonym_antonym/group_by_relation/  
     
     gives us the following output      
-    {  
-      "synonym": {  
-          "a cheap disreputable nightclub or dance hall": [  
-              "honkytonk",   
-              "dive"  
-          ],   
-          "drop steeply": [  
-              "plunge",   
-              "plunk",   
-              "dive"  
-          ],   
-          "plunge into water": [  
-              "dive"  
-          ],   
-          "a steep nose-down descent by an aircraft": [  
-              "nose_dive",   
-              "nosedive",   
-              "dive"  
-          ],   
-          "a distinguished female operatic singer; a female operatic star": [  
-              "prima_donna",   
-              "diva"  
-          ],   
-          "swim under water": [  
-              "dive"  
-          ],   
-          "a headlong plunge into water": [  
-              "diving",   
-              "dive"  
-          ]  
-      }  
+      {  
+        "synonym": {  
+                "a distinguished female operatic singer; a female operatic star": [  
+            "prima_donna",  
+            "diva"  
+        ],  
+                "drop steeply": [  
+            "plunge",  
+            "plunk"  
+        ],  
+                "a headlong plunge into water": [  
+            "diving"  
+        ],  
+                "a steep nose-down descent by an aircraft": [    
+            "nose_dive",  
+            "nosedive"  
+        ],  
+                "a cheap disreputable nightclub or dance hall": [  
+            "honkytonk"  
+        ]    
+        }    
     }  
 
 ### Constructing the url  
