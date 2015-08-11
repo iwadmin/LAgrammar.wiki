@@ -1,6 +1,6 @@
 This wiki depicts the structure of API that exposes various wordnet methods and functions, at the same time provides an abstraction, facilitating the process of looking up various words in the English language and their related words like synonyms, antonyms, entailments, etc.  
   
-# Looking up words related to a specified word having the specified relation(s)  
+## Looking up words related to a specified word having the specified relation(s)  
   
 ### API endpoint  
 >/v1/wordnet/_**word**_/_**relations_to_look_for**_/_**group_by**_  
