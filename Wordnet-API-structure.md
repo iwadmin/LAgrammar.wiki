@@ -95,12 +95,12 @@ This wiki depicts the structure of API that exposes various wordnet methods and 
   
 ### Constructing the url  
   The above mentioned endpoint is to be used with the host that is serving the API. Currently one such instance is served by nginx server running on an Ubuntu machine at 192.168.2.35. Hence the url of the two examples would be  
-> http://192.168.2.35/v1/wordnet/dive/synonym_antonym/group_by_relation/  
+> http://45.55.220.39:5001/v1/wordnet/dive/synonym_antonym/group_by_relation/  
 and  
-> http://192.168.2.35/v1/wordnet/dive/synonym_dform/group_by_definition/  
+> http://45.55.220.39:5001/v1/wordnet/dive/synonym_dform/group_by_definition/  
   
 In general, the url should look something like   
->http://192.168.2.35/v1/wordnet/_**word**_/_**relations_to_look_for**_/_**group_by**_  
+>http://45.55.220.39:5001/v1/wordnet/_**word**_/_**relations_to_look_for**_/_**group_by**_  
   
   
 ## Looking up the similarities between two specified words having  
