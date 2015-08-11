@@ -261,3 +261,37 @@ In general, the url should look something like
       ]  
   This structure warrants some explanation. The algorithm used for looking up the relation between two words is Dijkstra’s shortest path algorithm. The shortest path is defined as the number of nodes lying along the path. Hence here we extract 'all' of the shortest paths between the two words. And Each path as printed here is an element of the list. And each path is again a list of hops(or subpaths). Each subpath is actually a relationship between two nodes. So here a sample subpath involving three nodes, A, B and C, would be a list of two subpaths, one between A and B, and the other between B and C. The relationship could be in any direction, as here directions aren't important. Still each sub-path is specified with the starting word, ending word, the relationship type, definition associated with the relationship and the part of speech in which the starting word is to be used. Additionally, we also specify the starting and the ending words as specified in the API endpoint, for reference purposes.  
 
+
+## Looking up examples of a specified word
+  
+### API endpoint  
+>/v1/wordnet/_**word**_/_**buffer_parameter**_/_find_examples_    
+  
+1. **word** is the specified word whose examples we are looking for.  
+  
+3. **buffer_parameter** is simply a parameter in place to account for a future use of the same endpoint. As of now, this parameter can take up any value but cannot be omitted.     
+  
+  ### Example  
+  > /v1/wordnet/swing/*/find_examples/  
+      
+      {
+      "change direction with a swinging motion; turn": {
+        "swing": [
+            "swing forward"
+        ]
+      }, 
+      "move in a curve or arc, usually with the intent of hitting": {
+        "swing": [
+            "swing a bat"
+        ]
+      }, 
+      "a state of steady vigorous action that is characteristic of an activity": {
+        "swing": [
+            "it took time to get into the swing of things"
+        ]
+      }
+      }    
+
+   
+  The response for this API is a list of various definitions found for the specified word whose synonyms have examples as obtained from wordnet. Then the response is grouped by the found definitions. Each definition contains the synonyms having examples, with the examples listed out as values with the synonyms themselves as the keys.  
+
