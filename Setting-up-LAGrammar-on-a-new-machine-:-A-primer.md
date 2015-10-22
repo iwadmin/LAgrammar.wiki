@@ -43,7 +43,7 @@ Here the directory where is the package installed is specified as target here. A
 grammerguy@sidekick:~$ sudo pip3 install --user --target=language-check language-check  
 ```  
 
-5. **Get the LanguageTool-2.2 module from git hub and replace it with the LanguageTool-2.2 in the installation.**
+5. **Get the LanguageTool-2.2 module from git hub and replace the installed LanguageTool-2.2 with the one fetched from github.**    
 
 
 
